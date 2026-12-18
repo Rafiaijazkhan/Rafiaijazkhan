@@ -72,8 +72,10 @@ Teaching computers to do the work so I can rest and bed rot.
   <img src="footer.svg" alt="Thanks for stopping by" width="100%">
 </p>
 
+<div align="center">
 
-## 📈 Contribution Activity
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rafiaijazkhan&bg_color=FFF4E0&color=7A2E1D&line=F5B461&point=E8567F&area=true&area_color=F8D9A8&title_color=7A2E1D&hide_border=false&border_radius=20&custom_title=My%20Contribution%20Graph" width="100%" />
 
-[![Rafia's GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Rafiaijazkhan&theme=github-compact&hide_border=true&area=true)](https://github.com/Rafiaijazkhan)
+<img src="https://streak-stats.demolab.com/?user=Rafiaijazkhan&background=FFF4E0&border=F5B461&ring=5CC4A0&fire=F4A6C0&currStreakNum=7A2E1D&sideNums=7A2E1D&currStreakLabel=C8694F&sideLabels=C8694F&dates=C8694F&stroke=F5B461&border_radius=20" />
 
+</div>
