@@ -72,6 +72,8 @@ Teaching computers to do the work so I can rest and bed rot.
   <img src="footer.svg" alt="Thanks for stopping by" width="100%">
 </p>
 
+
 ## 📈 Contribution Activity
 
-[![Rafia's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Rafiaijazkhan&theme=github-compact&hide_border=true&area=true)](https://github.com/Rafiaijazkhan)
+[![Rafia's GitHub Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Rafiaijazkhan&theme=github-compact&hide_border=true&area=true)](https://github.com/Rafiaijazkhan)
+
