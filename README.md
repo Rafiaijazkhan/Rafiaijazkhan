@@ -65,17 +65,28 @@ Teaching computers to do the work so I can rest and bed rot.
 </p>
 
 <p align="center">
+
+<p align="center">
   <a id="experience"><img src="experience-flip.svg" alt="Experience: Software Intern at OneClout, Aug - Sep 2026" width="100%"></a>
+</p>
+
+### ✦ Contributions
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/F5B461/Rafiaijazkhan" alt="Contribution graph" width="100%">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Rafiaijazkhan&background=FFF4E0&border=F5B461&ring=5CC4A0&fire=F4A6C0&currStreakNum=7A2E1D&sideNums=7A2E1D&currStreakLabel=C8694F&sideLabels=C8694F&dates=C8694F&stroke=F5B461&border_radius=20" alt="GitHub streak">
+</p>
+
+### ✦ Contact
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-F5C4B3?style=for-the-badge&logo=linkedin&logoColor=712B13" alt="LinkedIn"></a>
+  <a href="mailto:YOUR@EMAIL.com"><img src="https://img.shields.io/badge/Email-9FE1CB?style=for-the-badge&logo=gmail&logoColor=085041" alt="Email"></a>
 </p>
 
 <p align="center">
   <img src="footer.svg" alt="Thanks for stopping by" width="100%">
 </p>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Rafiaijazkhan&bg_color=FFF4E0&color=7A2E1D&line=F5B461&point=E8567F&area=true&area_color=F8D9A8&title_color=7A2E1D&hide_border=false&border_radius=20&custom_title=My%20Contribution%20Graph" width="100%" />
-
-<img src="https://streak-stats.demolab.com/?user=Rafiaijazkhan&background=FFF4E0&border=F5B461&ring=5CC4A0&fire=F4A6C0&currStreakNum=7A2E1D&sideNums=7A2E1D&currStreakLabel=C8694F&sideLabels=C8694F&dates=C8694F&stroke=F5B461&border_radius=20" />
-
-</div>
