@@ -80,11 +80,13 @@ Teaching computers to do the work so I can rest and bed rot.
   <img src="https://streak-stats.demolab.com/?user=Rafiaijazkhan&background=FFF4E0&border=F5B461&ring=5CC4A0&fire=F4A6C0&currStreakNum=7A2E1D&sideNums=7A2E1D&currStreakLabel=C8694F&sideLabels=C8694F&dates=C8694F&stroke=F5B461&border_radius=20" alt="GitHub streak">
 </p>
 
+
+
 ### ✦ Contact
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-F5C4B3?style=for-the-badge&logo=linkedin&logoColor=712B13" alt="LinkedIn"></a>
-  <a href="mailto:YOUR@EMAIL.com"><img src="https://img.shields.io/badge/Email-9FE1CB?style=for-the-badge&logo=gmail&logoColor=085041" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/rafia-ijaz-98001a34a"><img src="linkedin-card.svg" alt="LinkedIn" width="48%"></a>
+  <a href="mailto:rafiaijazkhanniazi@gmail.com"><img src="email-card.svg" alt="Email" width="48%"></a>
 </p>
 
 <p align="center">
